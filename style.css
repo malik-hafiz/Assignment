@@ -1,0 +1,228 @@
+body {
+  margin: 50px 400px 0px 500px;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 28px;
+  background: #fff; 
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  text-decoration: none;
+  color: black;
+  font-size: 0px; 
+}
+.brand-name {
+  font-weight: 600;
+  font-size: 18px;
+}
+.nav-center {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  margin-left: 650px;
+  gap: 50px;
+}
+.nav-center a {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+  padding: 10px 14px;
+  border-radius: 6px;
+  
+  font-size: 15px;
+}
+.nav-center a.active {
+  background-color: blueviolet;
+  color: white;
+  font-size: 15px;
+  padding: 20px 30px;
+}
+.nav-center a:hover{
+  color: blueviolet;
+  background-color: rgb(231, 231, 228);
+}
+.nav-center .contact-btn {
+  background-color: blueviolet;
+  color: white;
+  padding: 20px 30px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+}
+.nav-center .contact-btn:hover {
+  color: blueviolet;
+  background-color: rgb(231, 231, 228);
+}
+.main{
+  margin: 200px 40px;
+}
+.container{
+  padding:48px 24px;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+.hero-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:32px;
+}
+h1{
+  font-size:56px;
+  line-height:1.02;
+  margin:0 0 12px 0;
+  font-weight:800;
+  color: black;
+}
+.name{
+  display:block;
+  color: black;
+}
+.lead{
+  color: #7a848f;
+  font-size:18px;
+  max-width: 60ch;
+  margin:0 0 20px 0;
+}
+.btn{
+  display:inline-block;
+  background-color: blueviolet;
+  color:white;
+  padding:12px 18px;
+  border-radius:8px;
+  text-decoration:none;
+  font-weight:600;
+}
+.hero-inner .btn:hover{
+  background-color: rgb(92, 62, 121);
+}
+.stats{
+  list-style:none;
+  padding:0;
+  margin:32px 0 0 0;
+  display:flex;
+  gap:40px;
+  align-items:flex-start;
+}
+.stats li{
+  text-align:center;
+  background-color:#f6ebfe;
+  margin-top: 100px;
+  padding: 20px 40px 20px 40px;
+}
+.stat-number{
+  display:block;
+  font-weight:700;
+  color: black;
+  font-size:20px;
+}
+.stat-label{
+  display:block;
+  color: #7a848f;
+  font-size:13px;
+  margin-top:6px;
+}
+.hero-right{
+  padding-top: 100px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+.profile{
+  border-radius:30px;
+  box-shadow: 50px 0px 90px rgb(168, 117, 216);
+}
+.profile-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 30px;
+  box-shadow: 50px 0px 150px rgb(121, 230, 230);
+  padding: 300px;
+  width: 1150px;
+  height: 400px;
+}
+.profile-wrap {
+  border-radius: 16px;
+  padding: 1px;
+  margin-right: 00px;
+}
+.profile-img {
+  background-color: #f6ebfe;
+  width: 500px;
+  height: 500px;
+  border-radius: 12px;
+}
+.right h1 {
+  font-size: 28px;
+  line-height: 1.3;
+}
+.right h1 span {
+  font-size: 28px;
+}
+.right p {
+  margin-top: 16px;
+  color: #6b7280;
+  font-size: 20px;
+}
+.actions {
+  margin-top: 25px;
+  display: flex;
+  gap: 14px;
+}
+.btn {
+  padding: 10px 18px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px; 
+}
+.btn.primary {
+  color: #fff;
+}
+.btn.primary:hover {
+  background-color: rgb(74, 36, 112);
+}
+.bn.outline {
+  color: black;
+  padding: 10px 18px;
+  border: gray solid 2px;
+  border-radius: 10px;
+  text-decoration: none;
+}
+.bn.outline:hover {
+  color: blueviolet;
+}
+ /* .pro1{
+  display: flex;
+  width: 2000px;
+  margin-top: 300px;
+  margin-left: 0px;
+
+}
+.w1{
+  margin-top: 200px;
+  margin-right: 0px;
+}  
+p{
+  
+  margin-top: 50px;
+  font-weight: 100;
+  color: #6b7280;
+  font-size: 25px;
+}
+.r1{
+  display: inline-block;
+  font-size: 50px;
+  padding: 20px 20px 20px 20px;
+  margin-left: 200px;
+  margin-bottom: 150px;
+  border: gray solid 2px;
+  border-radius: 20px; */
+/* } */
